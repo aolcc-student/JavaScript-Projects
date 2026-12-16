@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Countdown and Slideshow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>JavaScript Countdown and Slideshow</h1>
+
+    <h2>Countdown Timer</h2>
+    <p>Enter the number of seconds:</p>
+    <input id="seconds" type="number" min="1">
+    <button onclick="countdown()">Start Countdown</button>
+    <p id="timer"></p>
+
+    <h2>My Slideshow</h2>
+
+    <div class="slideshow">
+    <div class="slide active">Slide 1 - Welcome!</div>
+    <div class="slide">Slide 2 - Learning JavaScript</div>
+    <div class="slide">Slide 3 - My Coding Journey</div>
+    </div>
+
+    <button onclick="changeSlide(-1)">Previous</button>
+    <button onclick="changeSlide(1)">Next</button>
+
+    <script src="main.js"></script>
+</body>
+</html>
