@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Pizza Menu</title>
+        <link rel="stylesheet" href="pizza.css">
+    <script src="pizza.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h1>🍕 My Pizza Menu</h1>
+        <p>Build your own delicious pizza!</p>
+
+        <h2>Choose Your Pizza Size</h2>
+        <label><input type="radio" name="size" value="10" checked> Small - $10</label>
+        <label><input type="radio" name="size" value="13"> Medium - $13</label>
+        <label><input type="radio" name="size" value="16"> Large - $16</label>
+
+        <h2>Choose Your Crust</h2>
+        <select id="crust">
+            <option value="0">Regular Crust - Free</option>
+            <option value="3">Stuffed Crust - $3</option>
+            <option value="2">Thin Crust - $2</option>
+        </select>
+
+        <h2>Choose Your Toppings</h2>
+        <label><input type="checkbox" class="topping" value="2"> Pepperoni - $2</label>
+        <label><input type="checkbox" class="topping" value="2"> Mushrooms - $2</label>
+        <label><input type="checkbox" class="topping" value="2"> Bacon - $2</label>
+        <label><input type="checkbox" class="topping" value="2"> Extra Cheese - $2</label>
+        <label><input type="checkbox" class="topping" value="2"> Pineapple - $2</label>
+        <label><input type="checkbox" class="topping" value="2"> Olives - $2</label>
+        <label><input type="checkbox" class="topping" value="2"> Onions - $2</label>
+        <label><input type="checkbox" class="topping" value="2"> Green Peppers - $2</label>
+        <label><input type="checkbox" class="topping" value="2"> Tomatoes - $2</label>
+
+
+            <button type="button" onclick="calculateTotal()">Place Order</button>
+
+        <div id="receipt" aria-live="polite"></div>
+    </div>
+</body>
+</html>
