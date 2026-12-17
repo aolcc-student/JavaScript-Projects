@@ -1,0 +1,98 @@
+/* Style the entire page */
+body {
+font-family: Arial, sans-serif;
+text-align: center;
+background-color: #fffaf5;
+margin: 0;
+padding: 20px;
+}
+
+/* Center the heading */
+h1 {
+text-align: center;
+color: #55d37b;
+font-size: 36px;
+}
+
+#status {
+font-size: 20px;
+font-weight: bold;
+color: #333;
+}
+
+/* Container holds the table and canvas */
+.center-container {
+width: 608px;
+height: 608px;
+margin: 40px auto 20px;
+position: relative;
+}
+
+/* Tic Tac Toe table */
+table {
+border-collapse: collapse;
+border-style: hidden;
+width: 608px;
+height: 608px;
+}
+
+/* Each game square */
+td {
+border: 4px solid #9b59b6;
+width: 200px;
+height: 200px;
+padding: 0;
+cursor: pointer;
+text-align: center;
+vertical-align: middle;
+
+font-size: 130px;
+font-weight: bold;
+line-height: 1;
+
+background-size: 85% 85%;
+background-repeat: no-repeat;
+background-position: center;
+}
+
+/* Player colors */
+.x-mark {
+color: #e91e63;
+}
+
+.o-mark {
+color: #2196f3;
+}
+
+/* Winning line overlay */
+canvas {
+position: absolute;
+top: 0;
+left: 0;
+z-index: 10;
+pointer-events: none;
+}
+
+/* Restart button */
+#restart {
+padding: 12px 24px;
+background-color: #46ab9a;
+color: white;
+border: none;
+border-radius: 8px;
+font-size: 18px;
+cursor: pointer;
+}
+
+#restart:hover {
+background-color: #8dd0e8;
+}
+
+/* Fit the game on smaller screens */
+@media (max-width: 650px) {
+.center-container {
+transform: scale(calc((100vw - 30px) / 608));
+transform-origin: top center;
+margin-bottom: calc(-608px * (1 - (100vw - 30px) / 608) + 20px);
+}
+}
