@@ -1,0 +1,118 @@
+/* Basic page settings */
+html {
+    font-size: 70%;
+    box-sizing: border-box;
+}
+
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: inherit;
+}
+
+/* Calculator container */
+.calculator {
+    border: 1.2px solid darkslategray;
+    border-radius: 7px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 500px;
+    max-width: 95%;
+    background-color: #f4f4f4;
+}
+
+/* Calculator display */
+.calculator-screen {
+    width: 100%;
+    font-size: 5rem;
+    height: 80px;
+    border: none;
+    background-color: black;
+    color: white;
+    text-align: right;
+    padding: 0 20px;
+    border-radius: 7px 7px 0 0;
+    opacity: 1;
+    -webkit-text-fill-color: white;
+}
+
+/* All calculator buttons */
+button {
+    height: 70px;
+    border-radius: 3px;
+    border: 1px solid darkslategray;
+    background-color: white;
+    font-size: 3.2rem;
+    color: black;
+    cursor: pointer;
+    background-image: linear-gradient(
+    to bottom,
+    transparent,
+    transparent 50%,
+    rgba(0, 0, 0, 0.06)
+);
+}
+
+button:hover {
+    background-color: #e1e1e1;
+}
+
+/* Operator buttons */
+.operator {
+    color: black;
+    background-color: lightgray;
+    background-image: linear-gradient(
+    to bottom,
+    transparent,
+    transparent 50%,
+    rgba(0, 0, 0, 0.5)
+);
+}
+
+/* AC button */
+.all-clear {
+    background-color: red;
+    border-color: darkslategray;
+    color: white;
+}
+
+.all-clear:hover {
+    background-color: darkred;
+}
+
+/* Equals button */
+.equal-sign {
+    background-color: blue;
+    border-color: darkslategray;
+    color: white;
+    height: 100%;
+    grid-column: 4;
+    grid-row: 2 / 6;
+}
+
+.equal-sign:hover {
+    background-color: darkblue;
+}
+
+/* Calculator button grid */
+.calculator-keys {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 20px;
+    padding: 20px;
+}
+
+/* Adjust for smaller screens */
+    @media (max-width: 520px) {
+.calculator-keys {
+    gap: 10px;
+    padding: 10px;
+}
+
+button {
+    font-size: 2.5rem;
+    height: 60px;
+}
+}
